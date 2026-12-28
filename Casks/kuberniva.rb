@@ -1,6 +1,6 @@
 cask "kuberniva" do
-  version "0.8.1"
-  sha256 "e52c2c4cf5d3dc5d4ea9178471371086e96074216afde32f89092d853e8c279d"
+  version "0.9.0"
+  sha256 "2bae28ba0cf8a1b52b4cf646c43084b5805abf273e4064d2009b344b5e0c0918"
 
   url "https://github.com/velqa/Kuberniva/releases/download/v#{version}/Kuberniva_#{version}_universal.dmg"
   name "Kuberniva"
